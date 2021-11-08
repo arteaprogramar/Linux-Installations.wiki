@@ -5,37 +5,37 @@ El objetivo de las instrucciones es mostrar como se realiza la instalación del 
 ### Requisitos
 Instalación de "REMI Repository"
 
-##### Add Remi repository to Fedora 35:
+- Add Remi repository to Fedora 35:
 ```
 ➡ dnf -y install http://rpms.remirepo.net/fedora/remi-release-35.rpm
 ```
 
-##### Add Remi repository to Fedora 34:
+- Add Remi repository to Fedora 34:
 ```
 ➡ dnf -y install http://rpms.remirepo.net/fedora/remi-release-34.rpm
 ```
 
-##### Add Remi repository to Fedora 33:
+- Add Remi repository to Fedora 33:
 ```
 ➡ dnf -y install http://rpms.remirepo.net/fedora/remi-release-33.rpm
 ```
 
-##### Add Remi repository to Fedora 32:
+- Add Remi repository to Fedora 32:
 ```
 ➡ dnf -y install http://rpms.remirepo.net/fedora/remi-release-32.rpm
 ```
 
-##### Add Remi repository to Fedora 31:
+- Add Remi repository to Fedora 31:
 ```
 ➡ dnf -y install http://rpms.remirepo.net/fedora/remi-release-31.rpm
 ```
 
-##### Add Remi repository to Fedora 30:
+- Add Remi repository to Fedora 30:
 ```
 ➡ dnf -y install http://rpms.remirepo.net/fedora/remi-release-30.rpm
 ```
 
-##### Add Remi repository to Fedora 29:
+- Add Remi repository to Fedora 29:
 ```
 ➡ dnf install -y  http://rpms.remirepo.net/fedora/remi-release-29.rpm
 ```
