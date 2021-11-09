@@ -8,7 +8,9 @@ El objetivo de post es enseñarte como se instalar VirtualBox en las distribucio
 $ su
 ```
 
-### Descargar y mover a la ruta `/etc/yum.repos.d/` el repositorio de `virtualbox.repo`
+### Instalación de Repositorio
+
+Descargar y mover a la ruta `/etc/yum.repos.d/` el repositorio de `virtualbox.repo`
 
 ```sh
 $ wget https://download.virtualbox.org/virtualbox/rpm/el/virtualbox.repo -P /etc/yum.repos.d/
