@@ -1,5 +1,4 @@
-
-## Fedora 34 | Instalación de MySQL 5.7
+## Fedora 34 - 35 | Instalación de MySQL 5.7
 
 Documentación
 - [A Quick Guide to Using the MySQL Yum Repository](https://dev.mysql.com/doc/mysql-yum-repo-quick-guide/en/)
