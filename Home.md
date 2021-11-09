@@ -7,7 +7,7 @@ El objetivo de esta Wiki es poner a su disposición una lista de Software para i
 #### Fedora Linux
 - [Fedora 29 - 35 | Instalación de Apache Server y PHP 7.x](https://github.com/arteaprogramar/Linux-Instalaciones/wiki/Fedora-%7C-Apache-Server-y-PHP-7.x)
 - [Fedora 33 - 35 | Instalación de Postgresql 12 y PGAdmin4](https://github.com/arteaprogramar/Linux-Instalaciones/wiki/Fedora-%7C-Postgresql-12-y-PGAdmin4)
-- [Fedora 34 | Instalación de MySQL 5.7](https://github.com/arteaprogramar/Linux-Instalaciones/blob/main/Fedora%2034%20%7C%20Instalaci%C3%B3n%20de%20MySQL%205.7.md)
+- [Fedora 34 - 35 | Instalación de MySQL Server 5.7](https://github.com/arteaprogramar/Linux-Instalaciones/wiki/Fedora-%7C-MySQL-Server-5.7)
 
 #### RedHat Family Linux
 - [RedHat Family 8+ | Instalación de VirtualBox](https://github.com/arteaprogramar/Linux-Instalaciones/blob/main/RedHat%20Family%208%2B%20%7C%20Instalaci%C3%B3n%20de%20VirtualBox.md)
