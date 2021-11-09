@@ -88,7 +88,7 @@ $  sudo grep 'temporary password' /var/log/mysqld.log
 
 ```sh
 
-$  mysql -uroot -p
+$  mysql -u root -p
 
 
 ## Cambiar contraseña con la siguiente sentencia SQL
@@ -102,7 +102,7 @@ mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';
 
 ```sh
 
-$ /usr/bin/mysql_secure_installation
+$ sudo /usr/bin/mysql_secure_installation
 
 
 ```
