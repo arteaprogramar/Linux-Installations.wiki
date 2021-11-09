@@ -62,7 +62,7 @@ $ sudo dnf install mysql-community-server
 ```
 
 
-### Comenzar y conocer el servicio de MySQL
+### Configuración del servicio de MySQLServer
 
 ```sh
 $ sudo systemctl start mysqld
