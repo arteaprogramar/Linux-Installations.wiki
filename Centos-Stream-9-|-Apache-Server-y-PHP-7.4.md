@@ -1,4 +1,4 @@
-## CentOS Stream 9 | Instalación de Apache Server y PHP 7.x
+## CentOS Stream 9 | Instalación de Apache Server y PHP 7.4
 
 El objetivo de las instrucciones es mostrar como se realiza la instalación del servidor Apache & PHP 7.4.
 
