@@ -1,6 +1,6 @@
 ## Fedora 29 - 35 | Instalación de Apache Server y PHP 7.x
 
-El objetivo de las instrucciones es mostrar como se realiza la instalación del servidor Apache & PHP 7.3 en Fedora 28 o superior.
+El objetivo de las instrucciones es mostrar como se realiza la instalación del servidor Apache & PHP 7.x en Fedora 28 o superior.
 
 ### Requisitos
 Instalación de "REMI Repository"
