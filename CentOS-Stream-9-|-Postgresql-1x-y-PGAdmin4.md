@@ -40,7 +40,7 @@ Configuración del archivo "postgresql.conf" mediante "nano"
 $ sudo nano /var/lib/pgsql/12/data/postgresql.conf
 ```
 
-Se buscará la linea con la  siguiente instrucción  "  #listen_addresses=’listen’  "
+Se buscará la linea con la  siguiente instrucción  `#listen_addresses=’listen’`
 Se modificara de la siguiente manera
 
 ```sh
