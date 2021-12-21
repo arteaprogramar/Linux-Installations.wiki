@@ -32,7 +32,7 @@ $ apt -y install php7.4
 ### Instalación de las extensiones de PHP 7.4
 
 ```sh
-$ apt -y install php7.4-intl php7.4-cli php7.4-fpm php7.4-mysql php7.4-zip php7.4-devel php7.4-gd php7.4-mcrypt php7.4-mbstring php7.4-curl php7.4-xml php7.4-pear php7.4-bcmath php7.4-json php7.4-common
+$ apt -y install php7.4-intl php7.4-cli php7.4-fpm php7.4-mysql php7.4-zip php7.4-gd php7.4-mcrypt php7.4-mbstring php7.4-curl php7.4-xml php7.4-bcmath php7.4-json php7.4-common
 ```
 
 
