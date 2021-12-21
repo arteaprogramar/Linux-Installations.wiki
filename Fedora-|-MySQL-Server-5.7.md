@@ -111,7 +111,7 @@ $ sudo /usr/bin/mysql_secure_installation
 ```sh
 
 $ sudo firewall-cmd --permanent --zone=public --add-service=mysql
-$ sudo firewall-cmd --permanent --zone=public --add-port=5432/tcp
+$ sudo firewall-cmd --permanent --zone=public --add-port=3306/tcp
 $ sudo systemctl restart firewalld.service
 $ sudo systemctl restart mysqld
 
