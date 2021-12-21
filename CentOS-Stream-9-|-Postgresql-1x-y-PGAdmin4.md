@@ -70,10 +70,8 @@ host         all         all         xxx.xxx.xxx.xxx/32   md5
 ### Configuración del Firewall para conexiones remotas
 
 ```sh
-
-$ sudo firewall-cmd --permanent --zone=public --add-service=mysql
-$ sudo firewall-cmd --permanent --zone=public --add-port=3306/tcp
+$ sudo firewall-cmd --permanent --zone=public --add-port=5432/tcp
 $ sudo systemctl restart firewalld.service
-$ sudo systemctl restart mysqld
+$ sudo systemctl restart postgresql-13
 
 ```
