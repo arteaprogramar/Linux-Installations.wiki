@@ -15,14 +15,14 @@ Requisito
 
 ```sh
 $ cd /home/username/Download
-$ wget http://repo.mysql.com/mysql-apt-config_0.8.20-1_all.deb
+$ wget http://repo.mysql.com/mysql-apt-config_0.8.16-1_all.deb
 ```
 
 - Instalación del MySQL Repository
 
 ```sh
 $ su
-$ dpkg -i http://repo.mysql.com/mysql-apt-config_0.8.20-1_all.deb
+$ dpkg -i mysql-apt-config_0.8.16-1_all.deb
 ```
 
 ### Instalación de MySQL
