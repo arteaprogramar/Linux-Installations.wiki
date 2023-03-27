@@ -21,6 +21,7 @@ $ sudo apt update
 
 ```sh
 $ sudo apt install php8.2 libapache2-mod-php8.2
+```
 
 ### Instalación de las extensiones de PHP
 
