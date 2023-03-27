@@ -3,7 +3,6 @@
 El objetivo de las instrucciones es mostrar como se realiza la instalación del servidor Apache & la versión actual disponible en los repositorios oficiales de Debian.
 
 ### Requisitos
-Instalación de "REMI Repository"
 
 - Agregar el siguiente repositorio a Debian:
 
